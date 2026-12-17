@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body {background:#faf9f5;color:#20392e;font-family:Arial,sans-serif}
+h1,h2,h3,strong {font-family:Georgia,serif}
+button,select {cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible {outline:3px solid #c57240}
+th,td {padding:14px;text-align:left;border-bottom:1px solid #e9e8df}
+dialog::backdrop {background:#11261ecc}
+body:has(dialog[open]) {overflow:hidden}
